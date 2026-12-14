@@ -1,8 +1,8 @@
 Data set name: PMST Moirang Mantak Kom
 
-Data set developer(s): Kanshouwa Susie, Anja Karina Meduna, Sandra Auderset
+Data set developer(s): Susie Kanshouwa, Anja Karina Meduna, Sandra Auderset
 
-Data sheet author(s): Kanshouwa Susie, Sandra Auderset
+Data sheet author(s): Susie Kanshouwa, Sandra Auderset
 
 Others who contributed to this document: St. Timothy Kom
 
@@ -35,19 +35,20 @@ For Moirang Mantak, it is a version of the community orthography used by speaker
 
 **How many instances are there in total?**
 
-* Number of inflected forms: 205
-* Number of unique inflected forms: 78
+* Number of inflected forms: 203
+* Number of unique inflected forms: 74
 * Number of unique scenarios (person, number, TAM, polarity combinations): 163
 * Number of inflected forms per paradigm and subparadigm:
 
-|paradigm |variants_tag |paradigm_tag  |  n|
-|:--------|:------------|:-------------|--:|
-|pron     |unspecified  |              |  7|
-|fut.aff  |unspecified  |certain_fut   | 39|
-|fut.aff  |unspecified  |uncertain_fut | 39|
-|fut.neg  |unspecified  |              | 39|
-|nfut.aff |unspecified  |              | 39|
-|nfut.neg |unspecified  |              | 42|
+|paradigm |variants_tag |paradigm_tag  |overabundance_tag |  n|
+|:--------|:------------|:-------------|:-----------------|--:|
+|pron     |unspecified  |              |                  |  7|
+|fut.aff  |unspecified  |certain_fut   |                  | 39|
+|fut.aff  |unspecified  |uncertain_fut |optional_third    |  1|
+|fut.aff  |unspecified  |uncertain_fut |                  | 39|
+|fut.neg  |unspecified  |              |                  | 39|
+|nfut.aff |unspecified  |              |                  | 39|
+|nfut.neg |unspecified  |              |                  | 39|
 
 
 **Language varieties**
